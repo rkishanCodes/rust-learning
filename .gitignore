@@ -1,0 +1,12 @@
+# Rust build outputs
+**/target/
+**/*.rs.bk
+**/Cargo.lock  # Only for binaries, not libraries
+
+# IDE files
+**/.vscode/
+**/.idea/
+**/*.swp
+
+# macOS
+.DS_Store
